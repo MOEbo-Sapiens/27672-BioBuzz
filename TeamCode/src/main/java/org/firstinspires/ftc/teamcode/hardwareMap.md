@@ -5,7 +5,7 @@
 - **frontLeftMotor:** Reverse
 - **backLeftMotor:** Reverse
 - **intakeMotor:** Reverse
-- **rightIntakeServo:** Reverse
+- **leftIntakeServo:** Reverse
 
 ## Ports
 

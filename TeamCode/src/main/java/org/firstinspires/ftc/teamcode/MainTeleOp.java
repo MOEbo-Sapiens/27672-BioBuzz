@@ -16,7 +16,6 @@ public class MainTeleOp extends LinearOpMode {
         DcMotor frontRightMotor = hardwareMap.get(DcMotor.class, "frontRightMotor");
         DcMotor backRightMotor = hardwareMap.get(DcMotor.class, "backRightMotor");
 
-
         DcMotor intakeMotor = hardwareMap.get(DcMotor.class, "intakeMotor");
         DcMotor flywheelMotor = hardwareMap.get(DcMotor.class, "flywheelMotor");
 
@@ -29,7 +28,7 @@ public class MainTeleOp extends LinearOpMode {
         frontLeftMotor.setDirection(DcMotorSimple.Direction.REVERSE);
         backLeftMotor.setDirection(DcMotorSimple.Direction.REVERSE);
         intakeMotor.setDirection(DcMotorSimple.Direction.REVERSE);
-        rightIntakeServo.setDirection(CRServo.Direction.REVERSE);
+        leftIntakeServo.setDirection(CRServo.Direction.REVERSE);
 
         waitForStart();
 
@@ -61,13 +60,13 @@ public class MainTeleOp extends LinearOpMode {
 
             /* -------------------- Intake Mechanism --------------------  */
             if (left_bumper) {
-                leftIntakeServo.setPower(-1);
-                rightIntakeServo.setPower(-1);
+                leftIntakeServo.setPower(1);
+                rightIntakeServo.setPower(1);
                 intakeMotor.setPower(1);
 
             } else if (right_bumper) {
-                leftIntakeServo.setPower(1);
-                rightIntakeServo.setPower(1);
+                leftIntakeServo.setPower(-1);
+                rightIntakeServo.setPower(-1);
                 intakeMotor.setPower(-1);
 
             } else {
